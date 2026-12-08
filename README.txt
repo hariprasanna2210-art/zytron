@@ -1,28 +1,39 @@
-ZYTRON WEBSITE STARTER
-=====================
+ZYTRON PREMIUM WEBSITE — EXPANDED EDITION
+=========================================
 
-Files:
-- index.html       Home page
-- about.html       About ZYTRON
-- services.html    Services
-- portfolio.html   20 selected website projects
-- contact.html     Contact and enquiry form
-- styles.css       Responsive styles and visual system
-- script.js        Mobile navigation, hero slider and form validation
-- assets/zytron-logo.jpg  Uploaded ZYTRON logo
+Pages:
+1. index.html       Home
+2. about.html       About ZYTRON
+3. services.html    Services
+4. portfolio.html   Portfolio (20 supplied project links)
+5. contact.html     Contact and project enquiry form
 
-HOW TO RUN
-1. Extract the ZIP file.
+Assets:
+- assets/zytron-logo.jpg — supplied ZYTRON logo
+- Additional editorial photos load from Unsplash image CDN. Internet is required to display these photos.
+- Unsplash states its photos are free to download and use, including commercially, under the Unsplash License. Photo attribution is appreciated.
+
+Run locally:
+1. Extract the ZIP.
 2. Open the folder in VS Code.
-3. Open index.html with Live Server, or open it directly in a browser.
-4. Upload the complete folder to your web hosting public_html directory.
+3. Use Live Server and open index.html.
 
-IMPORTANT
-- The contact form currently performs browser-side validation only. It does not send email yet.
-- Before publishing, connect contact.html's form to a backend/API or a form service.
-- Official phone number, email address and social links were not provided, so none have been invented.
-- Portfolio links and company information are based on the supplied ZYTRON portfolio PDF.
-- Founder and co-founder profile sections have been omitted as requested.
+Publishing:
+Upload the complete folder, keeping the assets directory and all HTML/CSS/JS files together.
 
-DESIGN
-Dark technology interface with electric blue/cyan highlights and white typography inspired by the supplied logo. Responsive layouts for desktop, tablet and mobile.
+CONTACT INFORMATION:
+The supplied 9-page ZYTRON portfolio PDF lists Pondicherry, India but explicitly says official contact details and social channels can be added when finalised. It does NOT contain a verified phone number, email address, street address or social profile. These have not been invented. Add confirmed official details in contact.html and the footer when available.
+
+FORM:
+The enquiry form currently validates in the browser only. Connect it to a backend/API or form service before production to receive submissions.
+
+The founder/co-founder profiles remain removed as requested.
+
+VISUAL UPDATE:
+All five pages now use cinematic photographic hero imagery. The home hero has a layered robotics visual. Added scroll reveal, floating orbital elements, image drift, hover lift, button shine and navigation underline animations. Animations respect the visitor's reduced-motion accessibility preference.
+
+HOME HERO IMAGE:
+A custom ZYTRON-themed technology hero image is included locally at assets/zytron-home-hero-tech.jpg. It shows a technology workspace with cloud computing visuals, software development and a small robot, matching the company's AI, cloud, software and automation services. It does not require an external image request.
+
+LATEST HOME HERO UPDATE:
+The Home page now uses a redesigned full-width cinematic hero inspired by the supplied visual reference: large 'Ideas into Impact' message on the left, a custom AI/cloud/software workspace with robot on the right, six floating capability labels, five capability tiles, CTA buttons, carousel controls and a four-column proof strip. The new scene is stored locally at assets/zytron-hero-scene.jpg.
