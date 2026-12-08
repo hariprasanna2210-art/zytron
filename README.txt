@@ -37,3 +37,6 @@ A custom ZYTRON-themed technology hero image is included locally at assets/zytro
 
 LATEST HOME HERO UPDATE:
 The Home page now uses a redesigned full-width cinematic hero inspired by the supplied visual reference: large 'Ideas into Impact' message on the left, a custom AI/cloud/software workspace with robot on the right, six floating capability labels, five capability tiles, CTA buttons, carousel controls and a four-column proof strip. The new scene is stored locally at assets/zytron-hero-scene.jpg.
+
+RESPONSIVE HERO UPDATE:
+The Home hero has been refined for desktop, tablet, phones, extra-small phones and landscape phones. At tablet widths it changes to a single-column layout and reveals a dedicated image panel. At phone widths the hero image is shown in a clear 16:9 panel, capability tiles become a two-column grid, CTA buttons become full-width tap targets, and the proof strip becomes a two-column layout. The hero text and controls are constrained to the viewport to prevent horizontal overflow.

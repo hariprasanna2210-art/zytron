@@ -255,3 +255,123 @@
  .hero-scene img,.hero-float{animation:none!important}
  .hero-capability,.hero-edge-arrow{transition:none!important}
 }
+
+
+/* ---------------------------------------------------------
+   FINAL RESPONSIVE HERO PATCH — desktop, tablet and mobile
+   --------------------------------------------------------- */
+.hero-mobile-visual{display:none}
+.hero-zytron,
+.hero-zytron .hero-layout,
+.hero-zytron .hero-copy{min-width:0;max-width:100%}
+.hero-zytron .hero-layout{width:min(100% - 48px, var(--max, 1280px));margin-inline:auto}
+.hero-zytron .hero-slide h1{overflow-wrap:normal;word-break:normal}
+.hero-zytron .hero-description{overflow-wrap:anywhere}
+.hero-zytron .hero-actions .btn{white-space:normal;text-align:center}
+.hero-zytron .hero-capability{flex:1 1 88px}
+.hero-zytron .hero-floating-labels{overflow:visible}
+.hero-proof-strip .container{width:min(100% - 40px, var(--max, 1280px));margin-inline:auto}
+
+/* Tablet: switch to a single-column composition before the two-column grid gets cramped. */
+@media (max-width: 900px){
+  .hero-zytron{height:auto;min-height:0}
+  .hero-layout{
+    display:flex;flex-direction:column;align-items:stretch;justify-content:center;
+    height:auto;min-height:0;padding:58px 0 68px;
+  }
+  .hero-copy{width:100%;max-width:760px}
+  .hero-zytron h1{font-size:clamp(3.25rem,8vw,5rem);max-width:680px}
+  .hero-description{max-width:650px}
+  .hero-floating-labels{display:none}
+  .hero-mobile-visual{
+    display:block;position:relative;width:100%;aspect-ratio:16/7;min-height:190px;
+    margin:8px 0 24px;overflow:hidden;border:1px solid rgba(0,184,255,.55);
+    border-radius:18px;background:#06182c;box-shadow:0 14px 42px rgba(0,0,0,.25),0 0 28px rgba(0,148,255,.13);
+  }
+  .hero-mobile-visual img{
+    width:100%;height:100%;object-fit:cover;object-position:70% 53%;
+    display:block;filter:saturate(1.05);
+  }
+  .hero-mobile-visual:after{
+    content:"";position:absolute;inset:35% 0 0;
+    background:linear-gradient(0deg,rgba(2,10,23,.82),transparent);
+  }
+  .mobile-visual-tag{
+    position:absolute;z-index:1;left:14px;bottom:12px;
+    color:#eafaff;background:rgba(2,20,39,.72);border:1px solid rgba(0,190,255,.45);
+    border-radius:30px;padding:7px 12px;font-size:.72rem;letter-spacing:.025em;
+    backdrop-filter:blur(8px);
+  }
+  .hero-capabilities{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;margin:20px 0 24px}
+  .hero-capability{min-width:0;min-height:86px;padding:10px 6px}
+  .hero-capability b{font-size:.7rem}
+  .hero-actions{flex-wrap:wrap}
+  .hero-edge-arrow{top:auto;bottom:14px;width:40px;height:40px}
+  .hero-prev{left:16px}.hero-next{right:16px}
+  .hero-pagination{justify-content:center;margin:25px 0 0}
+  .hero-proof-strip .proof-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+/* Phones: keep every element inside the viewport and make tap targets comfortable. */
+@media (max-width: 600px){
+  .hero-zytron{overflow:hidden}
+  .hero-scene{inset:0;height:100%;opacity:.27}
+  .hero-scene img{object-position:72% center;animation:none}
+  .hero-vignette{
+    background:linear-gradient(180deg,rgba(2,10,23,.9) 0%,rgba(2,10,23,.78) 52%,#031020 100%);
+  }
+  .hero-layout{
+    width:calc(100% - 36px);padding:44px 0 76px;
+  }
+  .hero-copy{max-width:100%}
+  .hero-kicker{max-width:100%;white-space:normal;font-size:.68rem!important;line-height:1.35;padding:8px 11px;margin-bottom:18px}
+  .hero-zytron h1{
+    font-size:clamp(2.7rem,11.5vw,4rem);line-height:1.02;
+    letter-spacing:-.055em;margin-bottom:14px;
+  }
+  .hero-description{font-size:1rem!important;line-height:1.55;margin-bottom:17px}
+  .hero-mobile-visual{aspect-ratio:16/9;min-height:0;margin:18px 0 20px;border-radius:14px}
+  .hero-mobile-visual img{object-position:72% 52%}
+  .mobile-visual-tag{font-size:.63rem;left:10px;bottom:9px;padding:6px 9px}
+  .hero-capabilities{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:18px 0 22px}
+  .hero-capability{min-height:76px;flex:auto;padding:9px 7px}
+  .hero-capability .cap-icon{font-size:1.55rem}
+  .hero-capability b{font-size:.72rem}
+  .hero-actions{display:grid;grid-template-columns:1fr;gap:10px;width:100%;max-width:none}
+  .hero-actions .btn{width:100%;min-height:49px;padding:12px 16px}
+  .hero-pagination{margin-top:22px}
+  .hero-edge-arrow{bottom:14px;width:36px;height:36px}
+  .hero-prev{left:14px}.hero-next{right:14px}
+  .hero-proof-strip .proof-grid{width:calc(100% - 28px);padding:7px 0}
+  .proof-item{min-width:0;gap:9px;padding:13px 7px}
+  .proof-icon{font-size:1.45rem}
+  .proof-item strong{font-size:1.05rem}
+  .proof-item small{font-size:.68rem;line-height:1.25}
+}
+
+/* Extra-small phones and narrow split-screen widths. */
+@media (max-width: 360px){
+  .hero-layout{width:calc(100% - 28px);padding-top:38px}
+  .hero-zytron h1{font-size:2.55rem}
+  .hero-capabilities{gap:7px}
+  .hero-capability{min-height:70px}
+  .hero-capability b{font-size:.66rem}
+  .mobile-visual-tag{font-size:.57rem}
+  .proof-item{gap:6px;padding-inline:5px}
+  .proof-item strong{font-size:.96rem}
+  .proof-item small{font-size:.62rem}
+}
+
+/* Landscape phones: avoid an excessively tall hero. */
+@media (max-height: 520px) and (orientation: landscape) and (max-width: 900px){
+  .hero-layout{padding-top:28px;padding-bottom:62px}
+  .hero-mobile-visual{aspect-ratio:16/5;min-height:125px}
+  .hero-zytron h1{font-size:clamp(2.5rem,6vw,3.5rem)}
+  .hero-capability{min-height:66px}
+}
+
+/* Respect reduced-motion preferences. */
+@media (prefers-reduced-motion: reduce){
+  .hero-scene img{animation:none!important}
+  .hero-mobile-visual img{animation:none!important}
+}
