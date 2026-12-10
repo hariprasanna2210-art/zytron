@@ -7,7 +7,7 @@
 @media(max-width:390px){.process{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}}
 
 
-/* Curated free-to-use Unsplash photography, tinted to match ZYTRON's blue/cyan identity. */
+/* Curated free-to-use Unsplash photography, tinted to match ZYTRION's blue/cyan identity. */
 .hero-art{min-height:420px;z-index:1}.hero-photo-frame{position:relative;width:min(440px,100%);height:390px;border-radius:22px;overflow:hidden;border:1px solid rgba(48,171,255,.42);box-shadow:0 25px 90px rgba(0,115,255,.2)}
 .hero-photo-frame:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,12,25,.04) 20%,rgba(3,12,25,.8)),linear-gradient(115deg,rgba(0,115,255,.24),transparent 55%);pointer-events:none}
 .hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .7s,transform 4s}.hero-photo.active{opacity:1;transform:scale(1)}
@@ -38,7 +38,7 @@
 .content-band{background:radial-gradient(ellipse at 80% 20%,rgba(0,130,255,.18),transparent 42%),#08111e;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 @media(max-width:700px){.photo-grid{grid-template-columns:1fr}.photo-card,.photo-card img{min-height:240px}.image-feature{grid-template-columns:1fr;gap:20px}.image-feature img{height:250px}.image-feature.reverse img,.image-feature.reverse .feature-copy{order:initial}.image-strip{grid-template-columns:1fr 1fr}.image-strip img{height:145px}.contact-details{grid-template-columns:1fr}}
 
-/* ZYTRON cinematic hero imagery + motion system */
+/* ZYTRION cinematic hero imagery + motion system */
 .hero{isolation:isolate}
 .hero:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(5,8,15,.98) 0%,rgba(5,8,15,.83) 48%,rgba(5,8,15,.42) 100%),url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=2000&q=82") center/cover;opacity:.32}
 .hero-art{isolation:isolate}
@@ -98,9 +98,9 @@
 
 
 /* ---------------------------------------------------------
-   ZYTRON HOME HERO — editorial full-scene composition
+   ZYTRION HOME HERO — editorial full-scene composition
    --------------------------------------------------------- */
-.hero-zytron{
+.hero-zytrion{
   min-height:670px;
   height:min(740px,calc(100svh - 78px));
   display:block;
@@ -110,8 +110,8 @@
   border-bottom:1px solid rgba(33,159,255,.24);
   background:#031020;
 }
-.hero-zytron:before{display:none}
-.hero-zytron:after{display:none}
+.hero-zytrion:before{display:none}
+.hero-zytrion:after{display:none}
 .hero-scene{position:absolute;inset:0;z-index:-3;overflow:hidden}
 .hero-scene img{
   width:100%;height:100%;object-fit:cover;object-position:center 52%;
@@ -139,7 +139,7 @@
   box-shadow:0 0 24px rgba(0,142,255,.18);
 }
 .hero-kicker span{color:#10d8f4}
-.hero-zytron h1{
+.hero-zytrion h1{
   font:700 clamp(3.5rem,6.2vw,5.7rem)/.99 'Space Grotesk',sans-serif;
   letter-spacing:-.065em;margin:0 0 22px;max-width:700px;
   color:#f5f9ff;text-shadow:0 5px 28px rgba(0,0,0,.18);
@@ -211,25 +211,25 @@
 .proof-icon{font:2.1rem 'Space Grotesk';color:#0ed8f1;text-shadow:0 0 18px rgba(0,202,255,.35)}
 .proof-item strong{display:block;font:700 1.55rem 'Space Grotesk';line-height:1.2;color:#f5f9ff}
 .proof-item small{display:block;color:#c0d2e8;font-size:.86rem;margin-top:3px}
-.hero-zytron .hero-slide{display:none}
-.hero-zytron .hero-slide.active{display:block;animation:heroCopyIn .55s ease both}
+.hero-zytrion .hero-slide{display:none}
+.hero-zytrion .hero-slide.active{display:block;animation:heroCopyIn .55s ease both}
 @keyframes heroCopyIn{from{opacity:0;transform:translateY(13px)}to{opacity:1;transform:translateY(0)}}
 @keyframes floatBadge{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 @keyframes heroSceneDrift{from{transform:scale(1)}to{transform:scale(1.045)}}
 @media(max-width:1100px){
  .hero-layout{grid-template-columns:minmax(470px,.95fr) 1.05fr}
- .hero-zytron h1{font-size:clamp(3.2rem,6vw,4.7rem)}
+ .hero-zytrion h1{font-size:clamp(3.2rem,6vw,4.7rem)}
  .hero-capabilities{gap:8px}.hero-capability{min-width:78px;padding:10px 8px}
  .hero-float{transform:scale(.9)}.float-web,.float-genai,.float-auto{right:2%}
 }
 @media(max-width:760px){
- .hero-zytron{height:auto;min-height:0}
+ .hero-zytrion{height:auto;min-height:0}
  .hero-scene{inset:0 0 auto;height:100%;opacity:.43}
  .hero-scene img{object-position:68% center}
  .hero-vignette{background:linear-gradient(90deg,rgba(2,10,23,.96),rgba(2,10,23,.74)),linear-gradient(0deg,#031020 0%,transparent 75%)}
  .hero-layout{display:block;min-height:0;padding-top:64px;padding-bottom:62px}
  .hero-copy{max-width:100%}
- .hero-zytron h1{font-size:clamp(3rem,12vw,4.7rem);max-width:600px}
+ .hero-zytrion h1{font-size:clamp(3rem,12vw,4.7rem);max-width:600px}
  .hero-description{max-width:540px}
  .hero-capabilities{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:500px}
  .hero-capability{min-height:78px}
@@ -261,26 +261,26 @@
    FINAL RESPONSIVE HERO PATCH — desktop, tablet and mobile
    --------------------------------------------------------- */
 .hero-mobile-visual{display:none}
-.hero-zytron,
-.hero-zytron .hero-layout,
-.hero-zytron .hero-copy{min-width:0;max-width:100%}
-.hero-zytron .hero-layout{width:min(100% - 48px, var(--max, 1280px));margin-inline:auto}
-.hero-zytron .hero-slide h1{overflow-wrap:normal;word-break:normal}
-.hero-zytron .hero-description{overflow-wrap:anywhere}
-.hero-zytron .hero-actions .btn{white-space:normal;text-align:center}
-.hero-zytron .hero-capability{flex:1 1 88px}
-.hero-zytron .hero-floating-labels{overflow:visible}
+.hero-zytrion,
+.hero-zytrion .hero-layout,
+.hero-zytrion .hero-copy{min-width:0;max-width:100%}
+.hero-zytrion .hero-layout{width:min(100% - 48px, var(--max, 1280px));margin-inline:auto}
+.hero-zytrion .hero-slide h1{overflow-wrap:normal;word-break:normal}
+.hero-zytrion .hero-description{overflow-wrap:anywhere}
+.hero-zytrion .hero-actions .btn{white-space:normal;text-align:center}
+.hero-zytrion .hero-capability{flex:1 1 88px}
+.hero-zytrion .hero-floating-labels{overflow:visible}
 .hero-proof-strip .container{width:min(100% - 40px, var(--max, 1280px));margin-inline:auto}
 
 /* Tablet: switch to a single-column composition before the two-column grid gets cramped. */
 @media (max-width: 900px){
-  .hero-zytron{height:auto;min-height:0}
+  .hero-zytrion{height:auto;min-height:0}
   .hero-layout{
     display:flex;flex-direction:column;align-items:stretch;justify-content:center;
     height:auto;min-height:0;padding:58px 0 68px;
   }
   .hero-copy{width:100%;max-width:760px}
-  .hero-zytron h1{font-size:clamp(3.25rem,8vw,5rem);max-width:680px}
+  .hero-zytrion h1{font-size:clamp(3.25rem,8vw,5rem);max-width:680px}
   .hero-description{max-width:650px}
   .hero-floating-labels{display:none}
   .hero-mobile-visual{
@@ -314,7 +314,7 @@
 
 /* Phones: keep every element inside the viewport and make tap targets comfortable. */
 @media (max-width: 600px){
-  .hero-zytron{overflow:hidden}
+  .hero-zytrion{overflow:hidden}
   .hero-scene{inset:0;height:100%;opacity:.27}
   .hero-scene img{object-position:72% center;animation:none}
   .hero-vignette{
@@ -325,7 +325,7 @@
   }
   .hero-copy{max-width:100%}
   .hero-kicker{max-width:100%;white-space:normal;font-size:.68rem!important;line-height:1.35;padding:8px 11px;margin-bottom:18px}
-  .hero-zytron h1{
+  .hero-zytrion h1{
     font-size:clamp(2.7rem,11.5vw,4rem);line-height:1.02;
     letter-spacing:-.055em;margin-bottom:14px;
   }
@@ -352,7 +352,7 @@
 /* Extra-small phones and narrow split-screen widths. */
 @media (max-width: 360px){
   .hero-layout{width:calc(100% - 28px);padding-top:38px}
-  .hero-zytron h1{font-size:2.55rem}
+  .hero-zytrion h1{font-size:2.55rem}
   .hero-capabilities{gap:7px}
   .hero-capability{min-height:70px}
   .hero-capability b{font-size:.66rem}
@@ -366,7 +366,7 @@
 @media (max-height: 520px) and (orientation: landscape) and (max-width: 900px){
   .hero-layout{padding-top:28px;padding-bottom:62px}
   .hero-mobile-visual{aspect-ratio:16/5;min-height:125px}
-  .hero-zytron h1{font-size:clamp(2.5rem,6vw,3.5rem)}
+  .hero-zytrion h1{font-size:clamp(2.5rem,6vw,3.5rem)}
   .hero-capability{min-height:66px}
 }
 
